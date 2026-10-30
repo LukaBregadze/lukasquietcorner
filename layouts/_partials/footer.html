@@ -1,0 +1,19 @@
+<footer id="footer">
+    <div>
+        <p>{{ site.Title }}</p>
+
+        <nav id="footer-links">
+            <a href="https://codeberg.org/LukaBregadze/PersonalWebsite">
+                Source Code
+            </a>
+
+            <a href="{{ "contact/" | relURL }}">
+                Contact
+            </a>
+        </nav>
+
+        <p id="footer-copyright">
+            © {{ now.Year }} {{ site.Title }}
+        </p>
+    </div>
+</footer>

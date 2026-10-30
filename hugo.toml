@@ -1,0 +1,15 @@
+baseURL = 'https://lukasquitecorner.pages.dev/'
+locale = 'en'
+title = 'Lukas Quiet Corner'
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  description = 'My personal website, Built proudly with Hugo'
+
+[permalinks]
+  posts = '/posts/:slug/'
+
+[security]
+  allowContent = ['^text/html$']
