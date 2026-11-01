@@ -1,9 +1,6 @@
 baseURL = 'https://lukasquitecorner.pages.dev/'
 locale = 'en'
-title = 'Lukas Quiet Corner'
-
-[pagination]
-  pagerSize = 10
+title = "Luka's Quiet Corner"
 
 [params]
   description = 'My personal website, Built proudly with Hugo'
