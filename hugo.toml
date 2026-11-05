@@ -2,6 +2,12 @@ baseURL = 'https://lukasquietcorner.pages.dev/'
 locale = 'en'
 title = "Luka's Quiet Corner"
 
+disableKinds = ["taxonomy", "term"]   
+
+[taxonomies]
+  category = ""
+  tag = ""   
+
 [params]
   description = 'My personal website, Built proudly with Hugo'
 
