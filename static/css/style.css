@@ -164,8 +164,8 @@ main {
 
 .posts-content {
   text-align: center;
+  font-size: 1.25rem;
 }
-
 
 #footer {
   margin-top: 40px;
@@ -269,6 +269,11 @@ main {
   color: var(--text);
 }
 
+.content-page ul, ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
 
 @media (max-width: 650px) {
   .homepage-layout {
