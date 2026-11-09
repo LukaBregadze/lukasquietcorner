@@ -42,6 +42,13 @@ a {
   color: var(--primary);
 }
 
+ul, ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+
 /* Header */
 #homepage-header-title {
   text-align: center;
@@ -267,12 +274,6 @@ main {
   justify-content: center;
   font-size: 19px;
   color: var(--text);
-}
-
-.content-page ul, ol {
-  list-style: none;
-  padding: 0;
-  margin: 0;
 }
 
 @media (max-width: 650px) {
