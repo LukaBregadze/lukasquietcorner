@@ -1,0 +1,21 @@
+<nav class="language-switch" aria-label="Language">
+    {{ $currentLang := .Language.Lang }}
+
+    {{ range .AllTranslations }}
+        <a
+            class="language-switch__option{{ if eq .Language.Lang $currentLang }} is-active{{ end }}"
+            href="{{ .RelPermalink }}"
+            hreflang="{{ .Language.Lang }}"
+            lang="{{ .Language.Lang }}"
+            {{ if eq .Language.Lang $currentLang }}aria-current="page"{{ end }}
+        >
+            {{ if eq .Language.Lang "en" }}
+                EN
+            {{ else if eq .Language.Lang "ka" }}
+                ქარ
+            {{ else }}
+                {{ .Language.Lang | upper }}
+            {{ end }}
+        </a>
+    {{ end }}
+</nav>
