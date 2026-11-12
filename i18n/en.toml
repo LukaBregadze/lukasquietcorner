@@ -1,0 +1,32 @@
+[welcome-header-title]
+other = "Welcome to Luka's Quiet Corner!"
+
+[homepage-about-title]
+other = "About"
+
+[homepage-about-text]
+other = "This is my personal website, where I write on various themes im interested in and possibly more than just writing. Feel free to explore!"
+
+[homepage-links-title]
+other = "Useful Links"
+
+[homepage-links-about]
+other = "About"
+
+[homepage-links-books-read]
+other = "Books I've read (Unavailable)"
+
+[homepage-links-projects]
+other = "Projects (Unavailable)"
+
+[contact-text]
+other = "Contact"
+
+[donate-text]
+other = "Donate"
+
+[homepage-recent-posts-title]
+other = "Recent Posts"
+
+[homepage-posts-not-available]
+other = "Sorry for inconvenience, but I do not have any posts published yet!"

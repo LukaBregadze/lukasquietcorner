@@ -1,8 +1,27 @@
 baseURL = 'https://lukasquietcorner.pages.dev/'
-locale = 'en'
-title = "Luka's Quiet Corner"
-
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+newContentEditor = "hx"
 disableKinds = ["taxonomy", "term"]   
+
+[languages]
+  [languages.en]
+    languageName = "English"
+    languageCode = "en"
+    weight = 1
+    title = "Luka's Quiet Corner"
+    contentDir = "content/en"
+    [languages.en.params]
+      locale = "en"
+
+  [languages.ka]
+    languageName = "ქართული"
+    languageCode = "ka-GE"
+    weight = 2
+    title = "ლუკას მშვიდი კუთხე"
+    contentDir = "content/ka"
+    [languages.ka.params]
+      locale = "ka-GE"
 
 [taxonomies]
   category = ""

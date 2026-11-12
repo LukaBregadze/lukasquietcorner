@@ -1,7 +1,7 @@
 {{ define "main" }}
 
 <h1 id="homepage-header-title">
-    Welcome to Luka's Quiet Corner!
+    {{ T "welcome-header-title" }}
 </h1>
 
 <div class="homepage-layout">
@@ -9,29 +9,25 @@
     <div class="homepage-left-column">
 
         <section id="homepage-about-block">
-            <h2 id="homepage-left-main-title">About</h2>
+            <h2 id="homepage-left-main-title"> {{ T "homepage-about-title"}} </h2>
 
-            <p id="homepage-left-about-text">
-                This is my personal website, where I write on various
-                themes im interested in and possibly more than just
-                writing. Feel free to explore!
-            </p>
+            <p id="homepage-left-about-text"> {{ T "homepage-about-text" }} </p>
         </section>
 
         <section id="homepage-links-block">
-            <h2 id="homepage-links-title">Useful Links</h2>
+            <h2 id="homepage-links-title"> {{ T "homepage-links-title" }} </h2>
 
-            <a href="{{ "about/" | relURL }}">About</a>
-            <a>Books I've read (Unavailable)</a>
-            <a>Projects (Unavailable)</a>
-            <a href="{{ "contact/" | relURL }}">Contact</a>
-            <a href="{{ "donate/" | relURL }}">Donate</a>
+            <a href="{{ "about/" | relLangURL }}"> {{ T "homepage-links-about" }} </a>
+            <a> {{ T "homepage-links-books-read" }} </a>
+            <a> {{ T "homepage-links-projects"}} </a>
+            <a href="{{ "contact/" | relLangURL }}"> {{ T "contact-text" }} </a>
+            <a href="{{ "donate/" | relLangURL }}"> {{ T "donate-text" }} </a>
         </section>
 
     </div>
 
     <section id="homepage-posts-block">
-    <h2 id="homepage-posts-title">Recent Posts</h2>
+    <h2 id="homepage-posts-title"> {{ T "homepage-recent-posts-title" }} </h2>
 
     {{ $posts := where site.RegularPages "Section" "posts" }}
 
@@ -42,14 +38,11 @@
             </h3>
 
             <time datetime="{{ .Date.Format "2006-01-02" }}">
-                {{ .Date.Format "January 2, 2006" }}
+                {{ time.Format ":date_long" .Date }}
             </time>
         </article>
     {{ else }}
-        <p>
-            Sorry for inconvenience, but I do not have any posts
-            published yet!
-        </p>
+        <p> {{ T "homepage-posts-not-available" }} </p>
     {{ end }}
     </section>
 

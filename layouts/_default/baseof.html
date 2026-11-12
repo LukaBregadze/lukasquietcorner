@@ -1,9 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="{{ .Language.LanguageCode }}">
 <head>
     {{ partial "head.html" . }}
 </head>
 <body>
+
+    {{ partial "language-switch.html" . }}
 
     <main>
         {{ block "main" . }}{{ end }}
