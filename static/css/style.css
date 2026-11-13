@@ -338,13 +338,16 @@ main {
   #homepage-posts-block {
     height: 400px;
   }
+
+  #homepage-header-title {
+    font-size : 28px;
+    padding-top: 45px;
+  }
+
 }
 
 /* Small screens */
 @media (max-width: 380px) {
-  #homepage-header-title {
-    font-size: 28px;
-  }
   .language-switch {
     top: 10px;
     right: 10px;
