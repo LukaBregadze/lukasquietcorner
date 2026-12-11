@@ -1,33 +1,31 @@
 {{ define "main" }}
 
-<h1 id="homepage-header-title">
-    {{ T "welcome-header-title" }}
-</h1>
+<h1 id="homepage-header-title">{{ T "welcome-header-title" }}</h1>
 
 <div class="homepage-layout">
 
     <div class="homepage-left-column">
 
         <section id="homepage-about-block">
-            <h2 id="homepage-left-main-title"> {{ T "homepage-about-title"}} </h2>
+            <h2 id="homepage-left-main-title">{{ T "homepage-about-title"}}</h2>
 
-            <p id="homepage-left-about-text"> {{ T "homepage-about-text" }} </p>
+            <p id="homepage-left-about-text">{{ T "homepage-about-text" }}</p>
         </section>
 
         <section id="homepage-links-block">
-            <h2 id="homepage-links-title"> {{ T "homepage-links-title" }} </h2>
+            <h2 id="homepage-links-title">{{ T "homepage-links-title" }}</h2>
 
-            <a href="{{ "about/" | relLangURL }}"> {{ T "homepage-links-about" }} </a>
-            <a> {{ T "homepage-links-books-read" }} </a>
-            <a> {{ T "homepage-links-projects"}} </a>
-            <a href="{{ "contact/" | relLangURL }}"> {{ T "contact-text" }} </a>
-            <a href="{{ "donate/" | relLangURL }}"> {{ T "donate-text" }} </a>
+            <a href="{{ "about/" | relLangURL }}">{{ T "homepage-links-about" }}</a>
+            <a>{{ T "homepage-links-books-read" }}</a>
+            <a>{{ T "homepage-links-projects"}}</a>
+            <a href="{{ "contact/" | relLangURL }}">{{ T "contact-text" }}</a>
+            <a href="{{ "donate/" | relLangURL }}">{{ T "donate-text" }}</a>
         </section>
 
     </div>
 
     <section id="homepage-posts-block">
-    <h2 id="homepage-posts-title"> {{ T "homepage-recent-posts-title" }} </h2>
+    <h2 id="homepage-posts-title">{{ T "homepage-recent-posts-title" }}</h2>
 
     {{ $posts := where site.RegularPages "Section" "posts" }}
 
@@ -37,12 +35,10 @@
                 <a href="{{ .RelPermalink }}">{{ .Title }}</a>
             </h3>
 
-            <time datetime="{{ .Date.Format "2006-01-02" }}">
-                {{ time.Format ":date_long" .Date }}
-            </time>
+            <time datetime="{{ .Date.Format "2006-01-02" }}">{{ time.Format ":date_long" .Date }}</time>
         </article>
     {{ else }}
-        <p> {{ T "homepage-posts-not-available" }} </p>
+        <p>{{ T "homepage-posts-not-available" }}</p>
     {{ end }}
     </section>
 
