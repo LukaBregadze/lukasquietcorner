@@ -13,5 +13,9 @@
 
     {{ partial "footer.html" . }}
 
+
+    {{ if and (eq .Section "posts") (eq .Lang "ka") }}
+        <script src="{{ "js/TranslationWarningPopUp.js" | relURL }}" defer></script>
+    {{ end }}
 </body>
 </html>
