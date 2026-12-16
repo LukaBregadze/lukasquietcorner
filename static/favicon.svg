@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="512"
+   viewBox="0 0 135.46666 135.46667"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4 (e7c3feb100, 2024-10-09)"
+   sodipodi:docname="FirstLogo_TokyoNightStorm-BlackL.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#cccccc"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="1"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="cm"
+     inkscape:zoom="1.5536476"
+     inkscape:cx="212.40338"
+     inkscape:cy="269.04428"
+     inkscape:window-width="1914"
+     inkscape:window-height="1052"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer2"
+     showgrid="false" />
+  <defs
+     id="defs1">
+    <rect
+       x="234.93101"
+       y="79.168533"
+       width="140.95861"
+       height="175.07188"
+       id="rect80" />
+    <rect
+       x="80.455826"
+       y="111.99451"
+       width="350.14376"
+       height="268.40064"
+       id="rect58" />
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="16.390974 : 113.32493 : 1"
+       inkscape:vp_y="595.09103 : 12.537738 : 1"
+       inkscape:vp_z="16.390974 : -88.249452 : 1"
+       inkscape:persp3d-origin="-13.746477 : 12.537738 : 1"
+       id="perspective1" />
+    <rect
+       x="234.93101"
+       y="79.168533"
+       width="140.95861"
+       height="175.07188"
+       id="rect2" />
+  </defs>
+  <g
+     inkscape:groupmode="layer"
+     id="layer4"
+     inkscape:label="Root"
+     transform="translate(-6.0894413,-6.3273527)">
+    <g
+       inkscape:groupmode="layer"
+       id="layer3"
+       inkscape:label="ThirdLayer"
+       style="fill:#800080"
+       transform="translate(6.3361051,1.1930668)">
+      <rect
+         style="fill:#414868;stroke-width:0.359334;fill-opacity:1"
+         id="rect1"
+         width="66.145836"
+         height="66.145836"
+         x="67.759651"
+         y="68.746368"
+         ry="3.5"
+         rx="3.5"
+         inkscape:label="Rectangle" />
+      <path
+         d="m 306.64746,219.56343 q -15.4667,0 -24.43738,-8.66135 -8.97069,-8.66136 -8.97069,-23.81872 v -51.04011 q 0,-15.15737 8.97069,-23.81872 8.97068,-8.66136 24.43738,-8.66136 15.15737,0 24.12806,8.81602 8.97068,8.66136 8.97068,23.66406 h -13.92003 q 0,-9.58936 -5.10401,-14.69337 -4.94934,-5.25868 -14.0747,-5.25868 -9.12535,0 -14.38403,5.25868 -5.10401,5.10401 -5.10401,14.69337 v 51.04011 q 0,9.58935 5.10401,14.84803 5.25868,5.10401 14.38403,5.10401 9.12536,0 14.0747,-5.10401 5.10401,-5.25868 5.10401,-14.84803 h 13.92003 q 0,15.0027 -8.97068,23.81872 -8.97069,8.66135 -24.12806,8.66135 z"
+         id="text2"
+         style="font-size:154.667px;font-family:'JetBrains Mono';-inkscape-font-specification:'JetBrains Mono';text-align:center;white-space:pre;fill:#c0caf5"
+         inkscape:label="C"
+         transform="matrix(0.4510816,0,0,0.34482682,-37.420692,46.107927)"
+         aria-label="C" />
+    </g>
+    <g
+       inkscape:label="SecondLayer"
+       inkscape:groupmode="layer"
+       id="layer1"
+       transform="translate(0.51089452,14.475343)">
+      <rect
+         style="fill:#24283b;stroke-width:0.359334;fill-opacity:1"
+         id="rect78"
+         width="66.145836"
+         height="66.145836"
+         x="7.4390287"
+         y="55.464092"
+         ry="3.5"
+         rx="3.5"
+         inkscape:label="Rectangle" />
+      <path
+         d="m 39.006038,135.00036 -5.570148,-9.24753 q -0.216316,0 -0.486712,0 -0.270395,0.0541 -0.540791,0.0541 -5.461989,0 -8.706735,-3.13659 -3.190667,-3.19066 -3.190667,-8.49041 V 96.874593 q 0,-5.299752 3.190667,-8.43634 3.244746,-3.190667 8.706735,-3.190667 5.46199,0 8.652657,3.190667 3.244746,3.136588 3.244746,8.43634 v 17.305317 q 0,3.62329 -1.568294,6.32725 -1.568294,2.70396 -4.434487,4.05593 l 6.327255,10.43727 z m -6.597651,-13.51978 q 3.190667,0 5.083436,-2.00092 1.946848,-2.00093 1.946848,-5.29975 V 96.874593 q 0,-3.352905 -1.946848,-5.299752 -1.892769,-2.000927 -5.083436,-2.000927 -3.190667,0 -5.137514,2.000927 -1.892769,1.946847 -1.892769,5.299752 v 17.305317 q 0,3.29882 1.892769,5.29975 1.946847,2.00092 5.137514,2.00092 z"
+         id="text81"
+         style="font-size:54.0791px;font-family:'JetBrains Mono';-inkscape-font-specification:'JetBrains Mono';text-align:center;text-anchor:middle;fill:#c0caf5;stroke-width:0.349648"
+         inkscape:label="Q"
+         transform="scale(1.2438185,0.80397582)"
+         aria-label="Q" />
+    </g>
+    <g
+       inkscape:groupmode="layer"
+       id="layer2"
+       inkscape:label="FirstLayer"
+       transform="translate(-5.5522262)">
+      <rect
+         style="fill:#7aa2f7;fill-opacity:1;stroke-width:0.359334"
+         id="rect79"
+         width="66.145836"
+         height="66.145836"
+         x="46.302082"
+         y="13.229166"
+         ry="3.5"
+         rx="3.5"
+         inkscape:label="Rectangle" />
+      <path
+         d="M 279.11674,218.01676 V 105.10984 h 13.92003 v 100.22422 h 51.04011 v 12.6827 z"
+         id="text79"
+         style="font-size:154.667px;font-family:'JetBrains Mono';-inkscape-font-specification:'JetBrains Mono';text-align:center;white-space:pre;fill:#1a1b26"
+         inkscape:label="L"
+         transform="matrix(0.46182164,0,0,0.35427413,-64.527148,-10.935614)"
+         aria-label="L" />
+    </g>
+  </g>
+</svg>
