@@ -2,4 +2,4 @@ build:
     hugo --gc --minify
 
 server:
-    hugo server --disableFastRender
+    hugo server --disableFastRender --cleanDestinationDir
