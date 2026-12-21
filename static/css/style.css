@@ -328,6 +328,45 @@ main {
 }
 
 
+/* Return to home button */
+.return-home {
+    position: fixed;
+    top: 16px;
+    left: 16px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 6px;
+
+    border-radius: 8px;
+
+    color: var(--accent);
+    text-decoration: none;
+
+    transition:
+        background-color 0.15s ease,
+        color 0.15s ease;
+}
+
+.return-home:hover {
+    color: var(--text);
+    background-color: var(--surface);
+}
+
+.return-home:focus-visible {
+    outline: 2px solid var(--highlight);
+    outline-offset: 2px;
+}
+
+.return-home img {
+  display: block;
+  height: 32px;
+  width: 32px;
+}
+
+
 @media (max-width: 650px) {
   .homepage-layout {
     grid-template-columns: minmax(0, 1fr);
@@ -352,5 +391,12 @@ main {
     top: 10px;
     right: 10px;
   }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    .return-home {
+        transition: none;
+    }
 }
 

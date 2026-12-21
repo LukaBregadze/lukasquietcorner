@@ -7,6 +7,10 @@
 
     {{ partial "language-switch.html" . }}
 
+    {{ if not .IsHome }}<a class="return-home" href="{{ "/" | relLangURL }}">
+        <img class="return-home-icon" src="{{ "images/ReturnToHomeIcon.svg" | relURL }}" alt="Return To Home" />
+    </a>{{ end }}
+
     <main>
         {{ block "main" . }}{{ end }}
     </main>
