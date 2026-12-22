@@ -2,7 +2,7 @@ baseURL = 'https://lukasquietcorner.pages.dev/'
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
 newContentEditor = "hx"
-disableKinds = ["taxonomy", "term"]   
+disableKinds = ["taxonomy", "term", "rss"]   
 
 [languages]
   [languages.en]
