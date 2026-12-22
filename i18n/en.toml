@@ -30,3 +30,6 @@ other = "Recent Posts"
 
 [homepage-posts-not-available]
 other = "Sorry for inconvenience, but I do not have any posts published yet!"
+
+[ReturnToHome]
+other = "Return To Main Page"
