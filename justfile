@@ -1,5 +1,5 @@
 build:
-    hugo --gc --minify
+    hugo --gc --minify --cleanDestinationDir
 
 server:
-    hugo server --disableFastRender --cleanDestinationDir
+    hugo server --disableFastRender --cleanDestinationDir --noHTTPCache
