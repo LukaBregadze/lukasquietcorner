@@ -9,16 +9,29 @@ title = 'Donate'
   <section id="donation-links-section">
     <div id="donation-links-bitcoin">
       <img src="/images/Bitcoin.svg" alt="Bitcoin Logo">
-      <p>bc1qrsst7lu423zelh4aer4g6ahl77wpejxrrlytjf</p>
+      <p aria-live="polite">bc1qrsst7lu423zelh4aer4g6ahl77wpejxrrlytjf</p>
+      <button id="copyBitcoinButton" type="button" class="copy-button" aria-label="Copy address">
+        <img class="copy-icon" src="/images/CopyButtonIcon.svg" alt=""/>
+        <img class="checkmark-icon" src="/images/CheckmarkIcon.svg" alt=""/>
+      </button>
     </div>
     <div id="donation-links-solana">
       <img src="/images/Solana.svg" alt="Solana Logo">
-      <p>EsKdp6iq4NWaWvJmwioJEWrn6ufXB3bMP4iHdPqB5BU9</p>
+      <p aria-live="polite">EsKdp6iq4NWaWvJmwioJEWrn6ufXB3bMP4iHdPqB5BU9</p>
+      <button id="copySolanaButton" type="button" class="copy-button" aria-label="Copy address">
+        <img class="copy-icon" src="/images/CopyButtonIcon.svg" alt=""/>
+        <img class="checkmark-icon" src="/images/CheckmarkIcon.svg" alt=""/>
+      </button>
     </div>
     <div id="donation-links-usdc">
       <img src="/images/USDC_Logo.svg" alt="USDC Logo">
-      <p>EsKdp6iq4NWaWvJmwioJEWrn6ufXB3bMP4iHdPqB5BU9</p>
+      <p aria-live="polite">EsKdp6iq4NWaWvJmwioJEWrn6ufXB3bMP4iHdPqB5BU9</p>
+      <button id="copyUSDCButton" type="button" class="copy-button" aria-label="Copy address">
+        <img class="copy-icon" src="/images/CopyButtonIcon.svg" alt=""/>
+        <img class="checkmark-icon" src="/images/CheckmarkIcon.svg" alt=""/>
+      </button>
     </div>
     <p>Note: Use <strong>Solana Network</strong> to donate USDC too!</p>
   </section>
 </div>
+<script src="/js/copyButtons.js" defer></script>

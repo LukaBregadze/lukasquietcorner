@@ -256,6 +256,7 @@ main {
   padding-right: 10px;
   width: fit-content;
   margin-inline: auto;
+  display: flex;
 }
 
 #contact-page-email-section p {
@@ -367,6 +368,80 @@ main {
 }
 
 
+/* Copy Button */
+.copy-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+
+    padding: 6px;
+
+    border: none;
+    background: none;
+    font: inherit;
+    cursor: pointer;
+
+    border-radius: 8px;
+
+    color: var(--primary);
+    text-decoration: none;
+
+    transition:
+        background-color 0.15s ease,
+        color 0.15s ease;
+}
+
+.copy-button:hover {
+    color: var(--text);
+    background-color: var(--surface);
+}
+
+.copy-button:focus-visible {
+    outline: 2px solid var(--highlight);
+    outline-offset: 2px;
+}
+
+.copy-button img {
+    display: block;
+    height: 16px;
+    width: 16px;
+
+    transition:
+        opacity 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+/* Copy icon */
+.copy-icon {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Checkmark icon */
+.checkmark-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.5);
+}
+
+/* Copied state */
+.copy-button.is-copied .copy-icon {
+    opacity: 0;
+    transform: scale(0.5);
+}
+
+.copy-button.is-copied .checkmark-icon {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+
 @media (max-width: 650px) {
   .homepage-layout {
     grid-template-columns: minmax(0, 1fr);
@@ -396,7 +471,10 @@ main {
 /* Reduced motion support */
 @media (prefers-reduced-motion: reduce) {
     .return-home {
-        transition: none;
+      transition: none;
+    }
+    .copy-button img {
+      transition: none;
     }
 }
 
