@@ -437,6 +437,15 @@ main {
 }
 
 
+/* Quotes page */
+.quotes-section p {
+  font-size: 1.15rem;
+}
+
+#quotes-page-text-first-row {
+  font-size: 1.25rem;
+}
+
 @media (max-width: 650px) {
   .homepage-layout {
     grid-template-columns: minmax(0, 1fr);
