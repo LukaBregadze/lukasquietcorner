@@ -48,6 +48,15 @@ ul, ol {
   margin: 0;
 }
 
+/* Shared classes */
+.text-align-center {
+  text-align: center;
+}
+
+.justify-align-content {
+  text-align: center;
+  justify-content: center;
+}
 
 /* Header */
 #homepage-header-title {
@@ -199,12 +208,6 @@ main {
 }
 
 /* Donation Page */
-.donation-page {
-  justify-content: center;
-  text-align: center;
-  width: 100%;
-}
-
 #donation-page-text-first-row {
   font-size: 1.25rem;
   color: var(--muted);
