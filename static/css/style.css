@@ -446,6 +446,18 @@ main {
   font-size: 1.25rem;
 }
 
+
+/* Read Book Library */
+#readBookLibrary-page-text {
+  font-size: 1.25rem;
+}
+
+.readBookLibrary-page-book-section {
+  font-size: 1.15rem;
+}
+
+
+
 @media (max-width: 650px) {
   .homepage-layout {
     grid-template-columns: minmax(0, 1fr);
