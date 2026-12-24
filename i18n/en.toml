@@ -36,3 +36,12 @@ other = "Return To Main Page"
 
 [homepage-links-quotes]
 other = "Quotes"
+
+[pageNotFound-error-title]
+other = "404 - Page Not Found"
+
+[pageNotFound-error-text]
+other = "The page you're looking for doesn't exist or may have been moved."
+
+[pageNotFound-error-return-link]
+other = "Return to Main Page"

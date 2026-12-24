@@ -36,3 +36,12 @@ other = "მთავარ გვერდზე დაბრუნება"
 
 [homepage-links-quotes]
 other = "ციტატები"
+
+[pageNotFound-error-title]
+other = "404 - გვერდი ვერ მოიძებნა"
+
+[pageNotFound-error-text]
+other = "გვერდი, რომელსაც ეძებთ, არ არსებობს ან შესაძლოა გადატანილი იყოს."
+
+[pageNotFound-error-return-link]
+other = "მთავარ გვერდზე დაბრუნება"
