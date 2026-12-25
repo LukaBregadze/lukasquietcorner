@@ -94,7 +94,6 @@ main {
 #homepage-about-block,
 #homepage-links-block,
 #homepage-posts-block {
-  box-sizing: border-box;
   min-width: 0;
   background-color: var(--surface);
   border: 1px solid var(--border);
@@ -148,7 +147,6 @@ main {
 
 #homepage-posts-block p {
   text-align: center;
-  justify-content: center;
   font-size: 1.188rem;
 }
 
@@ -203,7 +201,6 @@ main {
 
 #footer-copyright {
   justify-content: center;
-  align-items: center;
   width: 100%;
 }
 
@@ -219,7 +216,6 @@ main {
 }
 
 #donation-links-section {
-  justify-content: center;
   text-align: center;
   width: 100%;
 }
@@ -229,9 +225,7 @@ main {
   height: 16px;
 }
 
-#donation-links-bitcoin,
-#donation-links-solana,
-#donation-links-usdc {
+.donation-link {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -264,7 +258,6 @@ main {
 
 #about-page-header-title {
   text-align: center;
-  justify-content: center;
 }
 
 .about-page p {
@@ -496,9 +489,7 @@ main {
 
 /* Reduced motion support */
 @media (prefers-reduced-motion: reduce) {
-    .return-home {
-      transition: none;
-    }
+    .return-home, 
     .copy-button img {
       transition: none;
     }
